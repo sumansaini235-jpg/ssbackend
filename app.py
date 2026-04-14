@@ -15,9 +15,6 @@ from PIL import Image
 import io
 from fastapi.middleware.cors import CORSMiddleware
 app=FastAPI(title="MNIST CNN API")
-
-app = FastAPI(title="MNIST CNN API")
-
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
