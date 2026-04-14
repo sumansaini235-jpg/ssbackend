@@ -13,7 +13,7 @@ import torch.nn as nn
 from torchvision import transforms
 from PIL import Image
 import io
-import fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.cors import CORSMiddleware
 app=FastAPI(title="MNIST CNN API")
 
 app = FastAPI(title="MNIST CNN API")
